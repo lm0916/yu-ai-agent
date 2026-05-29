@@ -1,0 +1,8 @@
+spring:
+  ai:
+    mcp:
+      client:
+        sse:
+          connections:
+            yu-image-search:
+              url: http://localhost:8127
